@@ -1,0 +1,2 @@
+Step 4: `git clone https://github.com/milan2milan/Memory_Aleart_System.git`
+Step 5: `sudo chmod u+x aleart_m.sh`
